@@ -1,11 +1,17 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import worker, { strona, TRENINGI } from "../src/index.js";
+import worker, { TRENINGI } from "../src/index.js";
 
-test("strona pokazuje każdy trening", () => {
-  const html = strona(TRENINGI);
-  assert.match(html, /2026-12-08 · bieg · 32 min/);
-  assert.match(html, /2026-12-10 · rower · 55 min/);
+const SEKRET = "sekret-testowy";
+
+test("strona pokazuje każdy trening", async () => {
+  const odpowiedz = await worker.fetch(
+    new Request("https://przyklad.invalid/", { headers: { "x-obejscie": SEKRET } }),
+    { OBEJSCIE: SEKRET },
+  );
+  assert.equal(odpowiedz.status, 200);
+  const tekst = await odpowiedz.text();
+  for (const t of TRENINGI) assert.ok(tekst.includes(`${t.data} · ${t.rodzaj} · ${t.minuty} min`), `brak: ${t.data}`);
 });
 
 test("punkt zdrowia odpowiada ok", async () => {

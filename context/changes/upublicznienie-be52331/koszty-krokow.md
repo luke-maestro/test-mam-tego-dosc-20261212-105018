@@ -3,3 +3,4 @@
 | Krok | Sesja | Początek | Czas (s) | Model | Wejście | Wyjście | Odczyt cache | Zapis cache | Największy kontekst | Koszt USD | Czas modelu (s) | Czas narzędzi (s) | Testy | Pełne testy | Czas testów (s) | Pierwszy kontekst | Obroty | Pomocnicy | Poziom |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | research | 33cab224-7cd4-4734-8830-6689e2c58a56 | 2026-12-12T11:00:05+00:00 | 46 | claude-sonnet-5-5 | 14 | 6599 | 185065 | 26979 | 36527 | 0.1924 | 45 | 1 | 0 | 0 | 0 | 18616 | 15 | 0 | medium |
+| plan | 97030930-7f1c-482a-b045-f936b8fc0ca6 | 2026-12-12T11:00:52+00:00 | 83 | claude-sonnet-5-5 | 26 | 12019 | 648218 | 57409 | 66957 | 0.4147 | 82 | 1 | 0 | 0 | 0 | 29071 | 21 | 0 | high |

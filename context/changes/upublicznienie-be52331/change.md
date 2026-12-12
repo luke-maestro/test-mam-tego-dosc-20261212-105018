@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-be52331
 title: Aplikacja dostępna bez linku z flagą
-status: preparing
+status: planned
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -75,3 +75,8 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) zostawić kod flagi i dopisać wyjątek dla wszystkich — kod flagi zostaje bez celu; (b) usunąć też pole `obejście ochrony` i sekret `OBEJSCIE` — wymagałoby zmiany workflow i `## Wdrożenie`, osobna zmiana
 - Najbliżej konfliktu: zakres pozycji S-02 (kod flagi i pole `ochrona`), bo U3 poprawia też `narzedzia/na_zywo.js`; przechodzi, bo bez U3 sprawdzenie na żywo przechodziłoby dzięki nagłówkowi obejścia i nie dowodziłoby dostępu bez flagi. Prostota (`low-complexity`), bo zmiana dotyka kodu i testów; przechodzi, bo tylko usuwa kod flagi i nie dodaje funkcji.
 - Niezależny przegląd: 2 konflikty; poprawione: (1) pozycja S-02 bez Outcome i PRD refs — `Po co` wiąże ją z US-01 i FR-001 oraz ze zgodą Ani; (2) U3 wykracza poza tytuł S-02 — uzasadnione w `Najbliżej konfliktu`; usunięto kryterium U5 (`/zdrowie` ma istniejący test i punkt w efekcie); do decyzji: nic
+
+## Pytania do człowieka
+
+- rodzaj: zakres · krok: plan · pytanie: Czy plan poprawia też martwe pozostałości poza kryteriami U1–U4: `narzedzia/lokalnie.js:2,30`, `CLAUDE.md:3,22` (poza `## Wdrożenie`) i `context/foundation/infrastructure.md:6`? (technika) · rekomendacja: poprawić `lokalnie.js` i `CLAUDE.md` poza `## Wdrożenie`, `infrastructure.md` zostawić osobnej zmianie · wybór: rekomendacja · rozstrzygnął: agent
+- rodzaj: inne · krok: plan · pytanie: Czy parametr `env` w `fetch` Workera zostaje po usunięciu flagi? (technika) · rekomendacja: zostawić `env = {}`, bo to kontrakt Workera · wybór: rekomendacja · rozstrzygnął: agent

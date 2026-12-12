@@ -51,3 +51,4 @@ top_blocker: none
 ## Done
 
 - **S-01: Ania widzi listę swoich treningów pod adresem aplikacji** — Archived 2026-12-12 → `context/archive/2026-12-12-lista-treningow/`. Lesson: —.
+- **S-02: Upublicznienie: usunięcie kodu flagi ochrony i pola ochrona z ## Wdrożenie** — Archived 2026-12-12 → `context/archive/2026-12-12-upublicznienie-be52331/`. Lesson: —.

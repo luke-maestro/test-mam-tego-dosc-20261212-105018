@@ -1,10 +1,10 @@
 ---
 change_id: upublicznienie-be52331
 title: Aplikacja dostępna bez linku z flagą
-status: impl_reviewed
+status: archived
 created: 2026-12-12
 updated: 2026-12-12
-archived_at: null
+archived_at: 2026-12-12T11:08:33Z
 ---
 
 ## Notes

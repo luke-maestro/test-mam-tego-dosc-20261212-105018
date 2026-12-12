@@ -18,6 +18,7 @@ top_blocker: none
 | ID   | Change ID    | Outcome (user can …) | Prerequisites | PRD refs | Status |
 | ---- | ------------ | -------------------- | ------------- | -------- | ------ |
 | S-01 | lista-treningow | Ania widzi listę swoich treningów pod adresem aplikacji | — | US-01 | done |
+| S-02 | upublicznienie-be52331 | — | — | — | ready |
 
 ## Baseline
 
@@ -38,6 +39,14 @@ top_blocker: none
 - **Risk:** pierwsza publikacja: za flagą do „tak” Ani
 - **Status:** done
 - **Potrzebuje:** nic
+
+### S-02: Upublicznienie: usunięcie kodu flagi ochrony i pola ochrona z ## Wdrożenie
+
+- **Change ID:** upublicznienie-be52331
+- **Status:** ready
+- **Outcome:** —
+- **Prerequisites:** —
+- **PRD refs:** —
 
 ## Done
 

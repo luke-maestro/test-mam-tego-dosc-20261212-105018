@@ -67,5 +67,5 @@ Test odpowiedzi Workera na `/` oraz porównanie z każdym wpisem `TRENINGI` w sp
 
 #### Automated
 
-- [x] 1.1 Test odpowiedzi Workera na `/` z listą treningów
-- [x] 1.2 Warunek sprawdzenia na żywo porównuje każdy trening
+- [x] 1.1 Test odpowiedzi Workera na `/` z listą treningów — 266666f
+- [x] 1.2 Warunek sprawdzenia na żywo porównuje każdy trening — 266666f

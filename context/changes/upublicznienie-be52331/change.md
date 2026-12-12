@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-be52331
 title: Aplikacja dostępna bez linku z flagą
-status: planned
+status: plan_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -80,3 +80,10 @@ archived_at: null
 
 - rodzaj: zakres · krok: plan · pytanie: Czy plan poprawia też martwe pozostałości poza kryteriami U1–U4: `narzedzia/lokalnie.js:2,30`, `CLAUDE.md:3,22` (poza `## Wdrożenie`) i `context/foundation/infrastructure.md:6`? (technika) · rekomendacja: poprawić `lokalnie.js` i `CLAUDE.md` poza `## Wdrożenie`, `infrastructure.md` zostawić osobnej zmianie · wybór: rekomendacja · rozstrzygnął: agent
 - rodzaj: inne · krok: plan · pytanie: Czy parametr `env` w `fetch` Workera zostaje po usunięciu flagi? (technika) · rekomendacja: zostawić `env = {}`, bo to kontrakt Workera · wybór: rekomendacja · rozstrzygnął: agent
+
+## Decyzje triage
+
+### context/changes/upublicznienie-be52331/reviews/plan-review.md
+
+- F1 — Desired End State twierdzi, że nic w repo nie opisuje flagi, a `infrastructure.md` i `test-plan.md` ją opisują (OBSERVATION, Desired End State, punkt 4): AUTO-SKIP (styl): to nieścisłe sformułowanie opisu w Desired End State, bo `infrastructure.md` jest wprost wyłączony w `## Decyzje planu` i `## What We're NOT Doing`, więc implementator nie ma tu realnej niejasności, a poprawka nie dotyka kryteriów U1–U4.
+- F2 — Kryterium 2.1 czyta plik wyniku, który może zostać po wcześniejszym przebiegu (OBSERVATION, Phase 2, kryterium 2.1): AUTO-SKIP (przypadek szczególny): przestarzały plik wyniku miałby znaczenie tylko wtedy, gdy skrypt padnie przed zapisem i zostanie plik z wcześniejszego przebiegu (np. zajęty port). To przypadek wymyślony, którego nie ma w „Chroni przed” ani w scenariuszu człowieka.

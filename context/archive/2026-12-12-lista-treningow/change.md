@@ -1,7 +1,8 @@
 ---
 change_id: lista-treningow
 title: Lista treningów na stronie głównej
-status: impl_reviewed
+status: archived
+archived_at: 2026-12-12T10:56:20Z
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null

@@ -142,6 +142,11 @@ Sprawdzenie `strona` dowodzi dostępu bez flagi (zwykły `fetch` bez nagłówkó
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: Kryterium 1.3 uruchomione jako '! grep ...' (negacja), bo grep bez trafień kończy się kodem 1, a wiersz wymaga Exit 0
+  - **Why**: Plan opisuje sukces jako brak wypisu grep (exit 1); negacja daje exit 0 przy braku trafień bez zmiany sensu kryterium
+  - **Criteria**: U2
+  - **Files**: `context/changes/upublicznienie-be52331/plan.md`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles. See `references/progress-format.md`.
@@ -150,9 +155,9 @@ Sprawdzenie `strona` dowodzi dostępu bez flagi (zwykły `fetch` bez nagłówkó
 
 #### Automated
 
-- [ ] 1.1 Przypadek strony przechodzi
-- [ ] 1.2 Przypadek zdrowia przechodzi
-- [ ] 1.3 Brak kodu flagi w Workerze
+- [x] 1.1 Przypadek strony przechodzi
+- [x] 1.2 Przypadek zdrowia przechodzi
+- [x] 1.3 Brak kodu flagi w Workerze
 
 ### Phase 2: Sprawdzenie na żywo, uruchomienie lokalne i opis bez flagi
 

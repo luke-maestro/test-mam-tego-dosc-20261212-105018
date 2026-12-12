@@ -76,3 +76,7 @@ archived_at: null
   - Rekomendacja: dopisać do roadmapy osobne pozycje na sumę minut i na dopisywanie treningów, po pierwszej publikacji — każda to osobny kawałek, a ten ma dostarczyć listę za flagą.
   - Pytanie: czy dopisać te dwie pozycje do roadmapy?
   - Odpowiedź do zatwierdzenia: „tak” przyjmuje rekomendację
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 10:54 · krok: implement · powód: odmowa uprawnień: Bash: git add test/strona.test.js narzedzia/na_zywo.js context/changes/lista-treningow/plan.md context/changes/lista-treningow/change.md context/changes/lista-treningow/runs/2026-12-12-110000-goal-implement.md; python3 /tmp/przebieg-rozmowy-83g1o3sd/grupa-1/publikacja-pierwsza/sta… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej

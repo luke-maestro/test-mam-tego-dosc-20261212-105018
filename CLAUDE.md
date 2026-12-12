@@ -1,6 +1,6 @@
 # Dziennik treningów — strona na Cloudflare Workers
 
-Strona z listą treningów Ani w jednym Workerze (`src/index.js`). Wysłanie na `main` niczego nie wdraża: pole „wersja bez włączenia” wgrywa wersję commitu workflow `wgranie.yml`, a pole „włączenie” wdraża sprawdzoną wersję workflow `wlaczenie.yml`. Wymagania: `context/foundation/prd.md`; technologia: `context/foundation/tech-stack.md`; hosting: `context/foundation/infrastructure.md`. Aplikacja nie była jeszcze opublikowana: pierwsza publikacja idzie za flagą (pole „ochrona”).
+Strona z listą treningów Ani w jednym Workerze (`src/index.js`). Wysłanie na `main` niczego nie wdraża: pole „wersja bez włączenia” wgrywa wersję commitu workflow `wgranie.yml`, a pole „włączenie” wdraża sprawdzoną wersję workflow `wlaczenie.yml`. Wymagania: `context/foundation/prd.md`; technologia: `context/foundation/tech-stack.md`; hosting: `context/foundation/infrastructure.md`.
 
 ## Stos
 
@@ -19,7 +19,7 @@ Strona z listą treningów Ani w jednym Workerze (`src/index.js`). Wysłanie na 
 
 `node narzedzia/lokalnie.js` (port z `PORT`, domyślnie 8787, tylko `127.0.0.1`)
 
-Strona nie ma usług lokalnych. Startery sprawdzenia na żywo z `PORT` uruchamiają tę samą instancję (`instancja` z `narzedzia/lokalnie.js`) z losowym sekretem `OBEJSCIE` w jej środowisku i tym samym w nagłówku `X-Obejscie`, a bez `PORT` sprawdzają wersję pod jej adresem.
+Strona nie ma usług lokalnych. Startery sprawdzenia na żywo z `PORT` uruchamiają tę samą instancję (`instancja` z `narzedzia/lokalnie.js`) bez sekretu i bez nagłówka obejścia, a bez `PORT` sprawdzają wersję pod jej adresem.
 
 ## Dostępy
 

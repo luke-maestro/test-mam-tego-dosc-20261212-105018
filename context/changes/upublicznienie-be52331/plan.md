@@ -146,6 +146,10 @@ Sprawdzenie `strona` dowodzi dostępu bez flagi (zwykły `fetch` bez nagłówkó
   - **Why**: Plan opisuje sukces jako brak wypisu grep (exit 1); negacja daje exit 0 przy braku trafień bez zmiany sensu kryterium
   - **Criteria**: U2
   - **Files**: `context/changes/upublicznienie-be52331/plan.md`
+- **PC2 (Phase 2)**: Kryteria 2.2 i 2.3 uruchomione jako '! grep ...' (negacja), bo grep bez trafień kończy się kodem 1, a wiersz wymaga Exit 0
+  - **Why**: Plan opisuje sukces jako brak wypisu grep (exit 1); negacja daje exit 0 przy braku trafień bez zmiany sensu kryterium (jak PC1)
+  - **Criteria**: U3, U4
+  - **Files**: `context/changes/upublicznienie-be52331/plan.md`
 
 ## Progress
 
@@ -163,7 +167,7 @@ Sprawdzenie `strona` dowodzi dostępu bez flagi (zwykły `fetch` bez nagłówkó
 
 #### Automated
 
-- [ ] 2.1 Sprawdzenie na żywo z PORT przechodzi bez nagłówka obejścia
-- [ ] 2.2 Brak obejścia w sprawdzeniu na żywo
-- [ ] 2.3 Wdrożenie nie ma linii ochrona
-- [ ] 2.4 Pełny zestaw przechodzi
+- [x] 2.1 Sprawdzenie na żywo z PORT przechodzi bez nagłówka obejścia
+- [x] 2.2 Brak obejścia w sprawdzeniu na żywo
+- [x] 2.3 Wdrożenie nie ma linii ochrona
+- [x] 2.4 Pełny zestaw przechodzi

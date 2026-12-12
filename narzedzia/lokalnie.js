@@ -1,5 +1,5 @@
 // Uruchomienie lokalne Workera: serwer Node na HOST (domyślnie 127.0.0.1) i PORT (domyślnie 8787), który podaje
-// każde zapytanie, z treścią, do worker.fetch ze środowiskiem `env` (sekret OBEJSCIE z tej samej zmiennej).
+// każde zapytanie, z treścią, do worker.fetch ze środowiskiem `env`.
 // Uruchomiony wprost słucha do przerwania; startery sprawdzenia na żywo biorą funkcję instancja i zamykają serwer
 // po sprawdzeniu. Wyjątek Workera to odpowiedź 500, a nie koniec procesu.
 import { createServer } from "node:http";
@@ -27,5 +27,5 @@ export async function instancja(port, host = "127.0.0.1", env = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  await instancja(process.env.PORT || 8787, process.env.HOST || "127.0.0.1", { OBEJSCIE: process.env.OBEJSCIE });
+  await instancja(process.env.PORT || 8787, process.env.HOST || "127.0.0.1");
 }

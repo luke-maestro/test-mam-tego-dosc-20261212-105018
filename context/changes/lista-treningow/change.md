@@ -1,7 +1,7 @@
 ---
 change_id: lista-treningow
 title: Lista treningów na stronie głównej
-status: new
+status: planned
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null

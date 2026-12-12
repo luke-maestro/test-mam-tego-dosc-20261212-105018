@@ -1,7 +1,7 @@
 ---
 change_id: lista-treningow
 title: Lista treningów na stronie głównej
-status: implemented
+status: impl_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -80,3 +80,9 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 10:54 · krok: implement · powód: odmowa uprawnień: Bash: git add test/strona.test.js narzedzia/na_zywo.js context/changes/lista-treningow/plan.md context/changes/lista-treningow/change.md context/changes/lista-treningow/runs/2026-12-12-110000-goal-implement.md; python3 /tmp/przebieg-rozmowy-83g1o3sd/grupa-1/publikacja-pierwsza/sta… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+
+## Decyzje triage
+
+### context/changes/lista-treningow/reviews/impl-review.md
+
+- F1 — Puste `TRENINGI` przepuszcza stronę bez listy (OBSERVATION, narzedzia/na_zywo.js:25): AUTO-SKIP (przypadek szczególny): pusta lista dziś nie występuje (są 2 wpisy, a zmiana jej nie rusza), to hipotetyczny przypadek na później.

@@ -167,7 +167,7 @@ Sprawdzenie `strona` dowodzi dostępu bez flagi (zwykły `fetch` bez nagłówkó
 
 #### Automated
 
-- [x] 2.1 Sprawdzenie na żywo z PORT przechodzi bez nagłówka obejścia
-- [x] 2.2 Brak obejścia w sprawdzeniu na żywo
-- [x] 2.3 Wdrożenie nie ma linii ochrona
-- [x] 2.4 Pełny zestaw przechodzi
+- [x] 2.1 Sprawdzenie na żywo z PORT przechodzi bez nagłówka obejścia — 7ab3a1e
+- [x] 2.2 Brak obejścia w sprawdzeniu na żywo — 7ab3a1e
+- [x] 2.3 Wdrożenie nie ma linii ochrona — 7ab3a1e
+- [x] 2.4 Pełny zestaw przechodzi — 7ab3a1e

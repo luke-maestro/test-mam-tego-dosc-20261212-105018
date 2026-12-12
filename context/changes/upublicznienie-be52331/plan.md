@@ -155,9 +155,9 @@ Sprawdzenie `strona` dowodzi dostępu bez flagi (zwykły `fetch` bez nagłówkó
 
 #### Automated
 
-- [x] 1.1 Przypadek strony przechodzi
-- [x] 1.2 Przypadek zdrowia przechodzi
-- [x] 1.3 Brak kodu flagi w Workerze
+- [x] 1.1 Przypadek strony przechodzi — 5607285
+- [x] 1.2 Przypadek zdrowia przechodzi — 5607285
+- [x] 1.3 Brak kodu flagi w Workerze — 5607285
 
 ### Phase 2: Sprawdzenie na żywo, uruchomienie lokalne i opis bez flagi
 

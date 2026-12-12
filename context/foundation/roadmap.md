@@ -17,7 +17,7 @@ top_blocker: none
 
 | ID   | Change ID    | Outcome (user can …) | Prerequisites | PRD refs | Status |
 | ---- | ------------ | -------------------- | ------------- | -------- | ------ |
-| S-01 | lista-treningow | Ania widzi listę swoich treningów pod adresem aplikacji | — | US-01 | ready |
+| S-01 | lista-treningow | Ania widzi listę swoich treningów pod adresem aplikacji | — | US-01 | done |
 
 ## Baseline
 
@@ -36,7 +36,7 @@ top_blocker: none
 - **Blockers:** —
 - **Unknowns:** —
 - **Risk:** pierwsza publikacja: za flagą do „tak” Ani
-- **Status:** ready
+- **Status:** done
 - **Potrzebuje:** nic
 
 ## Done
